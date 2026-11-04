@@ -1,16 +1,14 @@
-## Hi there 👋
+Oi, eu sou Ryan
 
-<!--
-**ryan-b140/ryan-b140** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou iniciante na programação e atualmente estou aprendendo Python. Tenho interesse em desenvolvimento de software e pretendo cursar Análise e Desenvolvimento de Sistemas (ADS).
 
-Here are some ideas to get you started:
+Tecnologias
+- Python
+- Git
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Objetivos
+- Aprender novas tecnologias.
+- Desenvolver projetos próprios.
+- Evoluir na programação.
+
