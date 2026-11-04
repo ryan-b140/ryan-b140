@@ -1,14 +1,16 @@
-Oi, eu sou Ryan
+oi, eu sou Ryan
 
-Sou iniciante na programação e atualmente estou aprendendo Python. Tenho interesse em desenvolvimento de software e pretendo cursar Análise e Desenvolvimento de Sistemas (ADS).
+Tenho 16 anos e estou iniciando minha jornada na programação. Atualmente estudo Python e estou desenvolvendo pequenos projetos para praticar meus conhecimentos. Tenho interesse em desenvolvimento de software e pretendo cursar Análise e Desenvolvimento de Sistemas (ADS).
 
 Tecnologias
 - Python
-- Git
-- GitHub
+- Git e GitHub
 
 Objetivos
-- Aprender novas tecnologias.
+- Aprimorar meus conhecimentos.
 - Desenvolver projetos próprios.
-- Evoluir na programação.
+- Conquistar minha primeira oportunidade na área de tecnologia.
+
+Contato
+- Email: batistaryan141@gmail.com
 
