@@ -1,10 +1,6 @@
 oi, eu sou Ryan
 
-Tenho 16 anos e estou iniciando minha jornada na programação. Atualmente estudo Python e estou desenvolvendo pequenos projetos para praticar meus conhecimentos. Tenho interesse em desenvolvimento de software e pretendo cursar Análise e Desenvolvimento de Sistemas (ADS).
-
-Tecnologias
-- Python
-- Git e GitHub
+estou iniciando minha jornada na programação. Atualmente estudo Python e estou desenvolvendo pequenos projetos para praticar meus conhecimentos. Tenho interesse em desenvolvimento de software e pretendo cursar Análise e Desenvolvimento de Sistemas (ADS).
 
 Objetivos
 - Aprimorar meus conhecimentos.
